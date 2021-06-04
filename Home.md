@@ -27,12 +27,14 @@ python3 GameProject
 ```
 doit test
 ```
-Тесты включают в себя следующие проверки:
-- проверка 9 классов (Player, Wall, Door, Exit, Floor, Dark, Coin, Trap, Enemy) из модуля base.py
-- проверка 1 функции self.game.read_room_file() из модуля base.py
-в test_base.py:
-- проверка класса Game() из модуля base.py
-- проверка класса MyMenu() из модуля menu.py
+в __init__.py:
+- происходит проверка 9 классов (Player(), Wall(), Door(), Exit(), Floor(), Dark(), Coin(), Trap(), Enemy()) на корректную инициализацию из модуля base.py
+- происходит проверка 2 методов класса Game() – read_room_file() и new() из модуля base.py
+- происходит проверка класса Game() из модуля base.py
+- происходит проверка класса MyMenu() из модуля menu.py
+
+Итого:
+- проверка 11 классов и 2 методов без использования интерактивных возможностей 
 
 Обновление и компиляция перевода:
 ```
