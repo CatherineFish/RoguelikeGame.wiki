@@ -20,7 +20,7 @@ pip3 install /RoguelikeGame/dist/GameProject-0.0.1-py3-none-any.whl
 ## Начало игры
 Для запуска игры в установленном репозитории выполните:
 ```
-python3 GameProject
+doit app
 ```
 ## Дополнительно
 Запуск тестов:
@@ -49,6 +49,18 @@ doit wheel
 Сборки архива с исходниками:
 ```
 doit sdist
+```
+Создание HTML документации:
+```
+doit html
+```
+Проверка стиля кода согласно flake8:
+```
+doit style
+```
+Проверка стиля кода согласно pydocstyle:
+```
+doit docstyle
 ```
 Очистка всех генератов
 ```
