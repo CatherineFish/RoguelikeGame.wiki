@@ -12,6 +12,15 @@ cd RoguelikeGame
 pip install build
 doit wheel
 ```
+Если появляется сообщение:
+```
+warning: build_py: byte-compiling is disabled, skipping.
+warning: install_lib: byte-compiling is disabled, skipping. 
+```
+Выполните:
+```
+export PYTHONDONTWRITEBYTECODE=1
+```
 В результате появится "колесо" `/RoguelikeGame/dist/GameProject-0.0.1-py3-none-any.whl`, которое можно устанавливать стандартным образом:
 ```
 pip3 install /RoguelikeGame/dist/GameProject-0.0.1-py3-none-any.whl
@@ -20,7 +29,7 @@ pip3 install /RoguelikeGame/dist/GameProject-0.0.1-py3-none-any.whl
 ## Начало игры
 Для запуска игры в установленном репозитории выполните:
 ```
-doit app
+python3 GameProject
 ```
 ## Дополнительно
 Запуск тестов:
