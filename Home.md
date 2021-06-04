@@ -59,9 +59,10 @@ doit wheel
 ```
 doit sdist
 ```
-Создание HTML документации:
+Создание HTML документации и её просмотр:
 ```
 doit html
+google-chrome build/html/index.html
 ```
 Проверка стиля кода согласно flake8:
 ```
