@@ -9,6 +9,7 @@ git clone git@github.com:CatherineFish/RoguelikeGame.git
 В полученной папке создайте wheel с помощью <a href="https://pydoit.org/contents.html">DoIt:
 ```
 cd RoguelikeGame
+pip3 install doit
 pip3 install build
 doit wheel
 ```
