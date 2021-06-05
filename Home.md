@@ -22,9 +22,9 @@ warning: install_lib: byte-compiling is disabled, skipping.
 ```
 export PYTHONDONTWRITEBYTECODE=1
 ```
-В результате появится "колесо" `/RoguelikeGame/dist/GameProject-0.0.1-py3-none-any.whl`, которое можно устанавливать стандартным образом:
+В результате появится "колесо" `/RoguelikeGame/dist/RoguelikeGame-0.0.1-py3-none-any.whl`, которое можно устанавливать стандартным образом:
 ```
-pip3 install /RoguelikeGame/dist/GameProject-0.0.1-py3-none-any.whl
+pip3 install /RoguelikeGame/dist/RoguelikeGame-0.0.1-py3-none-any.whl
 ```
 
 ## Начало игры
