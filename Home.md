@@ -11,6 +11,7 @@ git clone git@github.com:CatherineFish/RoguelikeGame.git
 cd RoguelikeGame
 pip3 install doit
 pip3 install build
+sudo apt install python3-babel
 doit wheel
 ```
 Если появляется сообщение:
@@ -21,10 +22,11 @@ warning: install_lib: byte-compiling is disabled, skipping.
 Выполните:
 ```
 export PYTHONDONTWRITEBYTECODE=1
+doit wheel
 ```
-В результате появится "колесо" `/RoguelikeGame/dist/RoguelikeGame-0.0.1-py3-none-any.whl`, которое можно устанавливать стандартным образом:
+В результате появится "колесо" `RoguelikeGame/dist/RoguelikeGame-0.0.1-py3-none-any.whl`, которое можно устанавливать стандартным образом:
 ```
-pip3 install /RoguelikeGame/dist/RoguelikeGame-0.0.1-py3-none-any.whl
+pip3 install RoguelikeGame/dist/RoguelikeGame-0.0.1-py3-none-any.whl
 ```
 
 ## Начало игры
