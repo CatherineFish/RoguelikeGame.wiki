@@ -4,9 +4,27 @@
 
 Склонируйте данный репозиторий и перейдите в создавшуюся директорию:
 ```
+mkdir Game
 git clone git@github.com:CatherineFish/RoguelikeGame.git
 cd RoguelikeGame
 ```
+### Вариант pipenv shell
+```
+pip3 install doit
+pip3 install babel
+pip3 install build
+pip3 install pipenv
+export PYTHONDONTWRITEBYTECODE=1
+doit wheel
+cd ..
+mkdir test_wheel
+cd test_wheel
+pipenv shell
+pip3 install ../RoguelikeGame/dist/GameProject-0.0.1-py3-none-any.whl
+```
+
+
+### Вариант virtualenv 
 В полученной папке создайте wheel с помощью скрипта start.sh:
 ```
 ./start.sh
@@ -17,9 +35,13 @@ cd ../test_wheel
 ```
 
 ## Начало игры
-Для запуска игры в установленном репозитории выполните:
+Для запуска игры на английском языке выполните:
 ```
-python3 -m GameProject
+LC_ALL="en_US.UTF-8" python -m  GameProject
+```
+Для запуска игры на русском языке выполните:
+```
+LC_ALL="ru_RU.UTF-8" python -m  GameProject
 ```
 ## Дополнительно
 В репозитории RoguelikeGame (а также в репозитории с исходниками) можно также выполнить:
