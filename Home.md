@@ -19,12 +19,17 @@ cd ../test_wheel
 ## Начало игры
 Для запуска игры в установленном репозитории выполните:
 ```
-python3 GameProject
+python3 -m GameProject
 ```
 ## Дополнительно
-Запуск тестов:
+В репозитории RoguelikeGame (а также в репозитории с исходниками) можно также выполнить:
+### Запуск тестов:
 ```
 doit test
+```
+В репозитории с исходниками:
+```
+python3 -m unittest -v
 ```
 в __init__.py:
 - происходит проверка 9 классов (Player(), Wall(), Door(), Exit(), Floor(), Dark(), Coin(), Trap(), Enemy()) на корректную инициализацию из модуля base.py
@@ -35,35 +40,69 @@ doit test
 Итого:
 - реализовано 15 тестов с проверкой 11 классов и 2 методов без использования интерактивных возможностей
 
-Обновление и компиляция перевода:
+### Обновление и компиляция перевода:
 ```
 doit po
 #Обновите перевод в po/ru/LC_MESSAGES/game.po
 doit mo 
 ```
-Сборка колеса(wheel):
+В репозитории с исходниками:
+```
+pybabel extract -o game.pot GameProject
+pybabel update -D game -d po -i game.pot
+#Обновите перевод в po/ru/LC_MESSAGES/game.po
+pybabel compile -D game -l ru -i po/ru/LC_MESSAGES/game.po -d GameProject
+```
+
+### Сборка колеса(wheel):
 ```
 doit wheel
 ```
-Сборки архива с исходниками:
+В репозитории с исходниками:
+```
+python3 -m build -w
+```
+### Сборки архива с исходниками:
 ```
 doit sdist
 ```
-Создание HTML документации и её просмотр:
+В репозитории с исходниками:
+```
+python3 -m build -s
+```
+### Создание HTML документации и её просмотр:
 ```
 doit html
 google-chrome build/html/index.html
 ```
-Проверка стиля кода согласно flake8:
+В репозитории с исходниками:
+```
+sphinx-build -M html source build
+google-chrome build/html/index.html
+```
+### Проверка стиля кода согласно flake8:
 ```
 doit style
 ```
-Проверка стиля кода согласно pydocstyle:
+В репозитории с исходниками:
 ```
-doit docstyle
+flake8 GameProject
 ```
-Очистка всех генератов
+### Проверка стиля кода согласно pydocstyle:
+```
+pydocstyle GameProject
+```
+В репозитории с исходниками:
+```
+sphinx-build -M html source build
+google-chrome build/html/index.html
+```
+### Очистка всех генератов
 ```
 doit myclean
+```
+В репозитории с исходниками:
+```
+git clean -xdf
 ```
 
