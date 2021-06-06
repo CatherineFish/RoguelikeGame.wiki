@@ -2,31 +2,18 @@
 
 ## Чтобы начать играть
 
-Склонируйте данный репозиторий:
+Склонируйте данный репозиторий и перейдите в создавшуюся директорию:
 ```
 git clone git@github.com:CatherineFish/RoguelikeGame.git
-```
-В полученной папке создайте wheel с помощью <a href="https://pydoit.org/contents.html">DoIt:
-```
 cd RoguelikeGame
-pip3 install doit
-pip3 install build
-sudo apt install python3-babel
-doit wheel
 ```
-Если появляется сообщение:
+В полученной папке создайте wheel с помощью скрипта start.sh:
 ```
-warning: build_py: byte-compiling is disabled, skipping.
-warning: install_lib: byte-compiling is disabled, skipping. 
+./start.sh
 ```
-Выполните:
+В результате появится "колесо" и уже созданная директория test_wheel (../test_wheel) c установленным модулем:
 ```
-export PYTHONDONTWRITEBYTECODE=1
-doit wheel
-```
-В результате появится "колесо" `RoguelikeGame/dist/RoguelikeGame-0.0.1-py3-none-any.whl`, которое можно устанавливать стандартным образом:
-```
-pip3 install RoguelikeGame/dist/RoguelikeGame-0.0.1-py3-none-any.whl
+cd ../test_wheel
 ```
 
 ## Начало игры
