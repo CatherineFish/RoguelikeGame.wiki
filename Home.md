@@ -5,6 +5,7 @@
 Склонируйте данный репозиторий и перейдите в создавшуюся директорию:
 ```
 mkdir Game
+cd Game
 git clone git@github.com:CatherineFish/RoguelikeGame.git
 cd RoguelikeGame
 ```
