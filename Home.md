@@ -38,11 +38,11 @@ cd ../test_wheel
 ## Начало игры
 Для запуска игры на английском языке выполните:
 ```
-LC_ALL="en_US.UTF-8" python -m  GameProject
+LC_ALL="en_US.UTF-8" python3 -m  GameProject
 ```
 Для запуска игры на русском языке выполните:
 ```
-LC_ALL="ru_RU.UTF-8" python -m  GameProject
+LC_ALL="ru_RU.UTF-8" python3 -m  GameProject
 ```
 ## Дополнительно
 В репозитории RoguelikeGame (а также в репозитории с исходниками) можно также выполнить:
