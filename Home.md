@@ -33,6 +33,7 @@ pip3 install ../RoguelikeGame/dist/GameProject-0.0.1-py3-none-any.whl
 В результате появится "колесо" и уже созданная директория test_wheel (../test_wheel) c установленным модулем:
 ```
 cd ../test_wheel
+. bin/activate
 ```
 
 ## Начало игры
