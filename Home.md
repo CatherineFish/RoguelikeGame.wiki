@@ -112,3 +112,7 @@ pydocstyle GameProject
 ```
 doit myclean
 ```
+В репозитории с исходниками:
+```
+git clean -xdf
+```
