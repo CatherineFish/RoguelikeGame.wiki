@@ -84,34 +84,28 @@ python3 -m build -s
 ```
 ### Создание HTML документации и её просмотр:
 ```
-pip3 install sphinx
 doit html
 google-chrome build/html/index.html
 ```
 В репозитории с исходниками:
 ```
-pip3 install sphinx
 sphinx-build -M html source build
 google-chrome build/html/index.html
 ```
 ### Проверка стиля кода согласно flake8:
 ```
-pip3 install flake8
 doit style
 ```
 В репозитории с исходниками:
 ```
-pip3 install flake8
 flake8 GameProject
 ```
 ### Проверка стиля кода согласно pydocstyle:
 ```
-pip3 install pydocstyle
 doit docstyle
 ```
 В репозитории с исходниками:
 ```
-pip3 install pydocstyle
 pydocstyle GameProject
 ```
 ### Очистка всех генератов
