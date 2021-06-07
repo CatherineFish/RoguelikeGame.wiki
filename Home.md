@@ -118,12 +118,12 @@ flake8 GameProject
 ### Проверка стиля кода согласно pydocstyle:
 ```
 pip3 install pydocstyle
-pydocstyle GameProject
+doit docstyle
 ```
 В репозитории с исходниками:
 ```
-sphinx-build -M html source build
-google-chrome build/html/index.html
+pip3 install pydocstyle
+pydocstyle GameProject
 ```
 ### Очистка всех генератов
 ```
