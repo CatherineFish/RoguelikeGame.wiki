@@ -107,14 +107,17 @@ google-chrome build/html/index.html
 ```
 ### Проверка стиля кода согласно flake8:
 ```
+pip3 install flake8
 doit style
 ```
 В репозитории с исходниками:
 ```
+pip3 install flake8
 flake8 GameProject
 ```
 ### Проверка стиля кода согласно pydocstyle:
 ```
+pip3 install pydocstyle
 pydocstyle GameProject
 ```
 В репозитории с исходниками:
