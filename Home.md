@@ -6,9 +6,9 @@
 Выполните следующие команды:
 ```
 mkdir Game
+cd Game
 pip3 install pipenv
 pipenv shell
-cd Game
 git clone git@github.com:CatherineFish/RoguelikeGame.git
 cd RoguelikeGame
 pip3 install doit
