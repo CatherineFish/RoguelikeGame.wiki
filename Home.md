@@ -25,7 +25,7 @@ pip3 install ../RoguelikeGame/dist/GameProject-0.0.1-py3-none-any.whl
 ```
 LC_ALL="en_US.UTF-8" python3 -m  GameProject
 ```
-Для запуска игры на русском языке выполните (для начала нужно выполнить сборку перевода):
+Для запуска игры на русском языке выполните:
 ```
 LC_ALL="ru_RU.UTF-8" python3 -m  GameProject
 ```
