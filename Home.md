@@ -10,9 +10,10 @@ pip3 install pipenv
 pipenv shell
 git clone git@github.com:CatherineFish/RoguelikeGame.git
 cd RoguelikeGame
-pip3 install doit
-pip3 install babel
-pip3 install build
+# установка основных модулей для игры
+pip3 install doit build babel
+# установка дополнительных модулей
+pip3 install sphinx flake8 pydocstyle
 export PYTHONDONTWRITEBYTECODE=1
 doit wheel
 cd ..
