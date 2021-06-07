@@ -2,28 +2,25 @@
 
 ## Чтобы начать играть
 
-Склонируйте данный репозиторий и перейдите в создавшуюся директорию:
+### Вариант pipenv
+Выполните следующие команды:
 ```
 mkdir Game
+pip3 install pipenv
+pipenv shell
 cd Game
 git clone git@github.com:CatherineFish/RoguelikeGame.git
 cd RoguelikeGame
-```
-### Вариант pipenv shell
-```
 pip3 install doit
 pip3 install babel
 pip3 install build
-pip3 install pipenv
 export PYTHONDONTWRITEBYTECODE=1
 doit wheel
 cd ..
 mkdir test_wheel
 cd test_wheel
-pipenv shell
 pip3 install ../RoguelikeGame/dist/GameProject-0.0.1-py3-none-any.whl
 ```
-
 
 ### Вариант virtualenv 
 В полученной папке создайте wheel с помощью скрипта start.sh:
@@ -132,8 +129,3 @@ pydocstyle GameProject
 ```
 doit myclean
 ```
-В репозитории с исходниками:
-```
-git clean -xdf
-```
-
