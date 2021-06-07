@@ -41,7 +41,7 @@ cd ../test_wheel
 ```
 LC_ALL="en_US.UTF-8" python3 -m  GameProject
 ```
-Для запуска игры на русском языке выполните:
+Для запуска игры на русском языке выполните (для начала нужно выполнить сборку перевода):
 ```
 LC_ALL="ru_RU.UTF-8" python3 -m  GameProject
 ```
@@ -70,8 +70,10 @@ doit po
 #Обновите перевод в po/ru/LC_MESSAGES/game.po
 doit mo 
 ```
-В репозитории с исходниками:
+В репозитории с исходниками (в корневой директории):
 ```
+mkdir GameProject/ru
+mkdir GameProject/ru/LC_MESSAGES
 pybabel extract -o game.pot GameProject
 pybabel update -D game -d po -i game.pot
 #Обновите перевод в po/ru/LC_MESSAGES/game.po
