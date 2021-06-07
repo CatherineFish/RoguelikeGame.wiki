@@ -95,11 +95,13 @@ python3 -m build -s
 ```
 ### Создание HTML документации и её просмотр:
 ```
+pip3 install sphinx
 doit html
 google-chrome build/html/index.html
 ```
 В репозитории с исходниками:
 ```
+pip3 install sphinx
 sphinx-build -M html source build
 google-chrome build/html/index.html
 ```
